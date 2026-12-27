@@ -16,8 +16,8 @@ public class GameObjects {
 		for (GameObject obj : objects){
 		if (type.isInstance(obj)){
 			result.add(type.cast(obj));
+			}
 		}
 		return  result;
-		}
 	}
 }
